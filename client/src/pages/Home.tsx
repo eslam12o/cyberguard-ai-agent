@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { AlertCircle, Shield, Zap, BarChart3, ArrowRight } from "lucide-react";
+import { useLocation } from "wouter";
 
 /**
  * CyberGuard AI Agent - Security Incident Response Dashboard
@@ -12,6 +13,7 @@ import { AlertCircle, Shield, Zap, BarChart3, ArrowRight } from "lucide-react";
  * - Minimal but impactful layout
  */
 export default function Home() {
+  const [, navigate] = useLocation();
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950">
       {/* Navigation Header */}
@@ -35,13 +37,21 @@ export default function Home() {
             <h2 className="text-5xl font-bold text-white mb-4 leading-tight">Intelligent Security Incident Response</h2>
             <p className="text-xl text-slate-400 mb-8">Automated threat analysis, context-driven decisions, and instant remediation powered by Elasticsearch Agent Builder.</p>
             <div className="flex gap-4">
-              <Button className="bg-blue-600 hover:bg-blue-700 text-white" size="lg">
-                Start Agent Chat
-                <ArrowRight className="w-4 h-4 ml-2" />
-              </Button>
-              <Button variant="outline" className="border-slate-700 text-slate-300 hover:bg-slate-800" size="lg">
-                View Documentation
-              </Button>
+              <Button 
+              onClick={() => navigate('/dashboard')}
+              className="bg-blue-600 hover:bg-blue-700 text-white" 
+              size="lg"
+            >
+              View Dashboard
+              <ArrowRight className="w-4 h-4 ml-2" />
+            </Button>
+            <Button 
+              variant="outline" 
+              className="border-slate-700 text-slate-300 hover:bg-slate-800" 
+              size="lg"
+            >
+              View Documentation
+            </Button>
             </div>
           </div>
         </div>
