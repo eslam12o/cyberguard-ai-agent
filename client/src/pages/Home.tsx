@@ -36,21 +36,22 @@ export default function Home() {
           <div className="max-w-3xl mb-8">
             <h2 className="text-5xl font-bold text-white mb-4 leading-tight">Intelligent Security Incident Response</h2>
             <p className="text-xl text-slate-400 mb-8">Automated threat analysis, context-driven decisions, and instant remediation powered by Elasticsearch Agent Builder.</p>
-            <div className="flex gap-4">
+            <div className="flex flex-col sm:flex-row gap-4">
               <Button 
-              onClick={() => navigate('/dashboard')}
+              onClick={() => navigate('/agent')}
               className="bg-blue-600 hover:bg-blue-700 text-white" 
               size="lg"
             >
-              View Dashboard
+              Start Agent Chat
               <ArrowRight className="w-4 h-4 ml-2" />
             </Button>
             <Button 
+              onClick={() => navigate('/dashboard')}
               variant="outline" 
               className="border-slate-700 text-slate-300 hover:bg-slate-800" 
               size="lg"
             >
-              View Documentation
+              View Dashboard
             </Button>
             </div>
           </div>
