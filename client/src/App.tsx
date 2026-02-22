@@ -7,6 +7,7 @@ import { ThemeProvider } from "./contexts/ThemeContext";
 import Home from "./pages/Home";
 import AdvancedDashboard from "./pages/AdvancedDashboard";
 import AgentInterface from "./pages/AgentInterface";
+import IncidentDetails from "./pages/IncidentDetails";
 
 
 function Router() {
@@ -15,6 +16,7 @@ function Router() {
       <Route path={"\\"} component={Home} />
       <Route path={"/dashboard"} component={AdvancedDashboard} />
       <Route path={"/agent"} component={AgentInterface} />
+      <Route path={"/incident/:id"} component={IncidentDetails} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />
